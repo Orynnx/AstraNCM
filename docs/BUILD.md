@@ -17,7 +17,7 @@ Android 使用项目私有 `.local/release.jks` 签名。`.local/signing.propert
 
 Gradle 依赖下载需要可达 Google Maven/Maven Central。本次构建仅给进程设置了已有本机代理；应用与仓库没有硬编码本机代理。没有更改系统网络配置。
 
-音频依赖：`ffmpeg_kit_flutter_new_audio 2.5.2`；Windows CMake 下载 `8.1.2-audio` 发布的原生库。Android 由同一插件的 Maven 依赖提供。无需原 FFmpegKit 已下架的旧二进制。
+音频依赖：`ffmpeg_kit_flutter_new_audio 3.0.0`；Windows CMake 下载 `8.1.3-audio` 发布的原生库。Android 由同一插件的 Maven 依赖提供。无需原 FFmpegKit 已下架的旧二进制。
 
 Windows 交付目录需包含 Release 中全部 runtime DLL/data，以及 Visual C++ x64 CRT 运行库。`tools/package_release.ps1` 完成复制、打包和 SHA-256 清单。目录分发允许替换 LGPL 动态库；原生库源码与构建入口见 THIRD_PARTY_NOTICES.md。
 
@@ -27,3 +27,5 @@ v1.2 的安装器使用官方 Inno Setup 6.7.3。先运行 `tools/package_releas
 
 `tools/ncm_ref.py` 是 Claude 独立提供的参考实现，只用于测试。`tools/prepare_fixtures.py` 利用已有本机 FFmpeg DLL 生成合成双声道样本，生成过程中不下载音乐。Python 开发测试依赖 cryptography、Pillow，独立标签验收额外使用 mutagen。
 
+
+第三方组件的发布义务、源码包与替换库方法见 [第三方源码说明](THIRD_PARTY_SOURCE.md)。发布二进制时应同时提供对应源码包。

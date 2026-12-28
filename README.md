@@ -80,4 +80,6 @@ NCM 测试使用合成样本，尚需真实客户端文件验证不同版本的�
 
 项目自有代码采用 [MIT](LICENSE) 许可证。第三方组件各自适用其许可证，FFmpegKit / FFmpeg 的许可和源码入口见 [第三方声明](THIRD_PARTY_NOTICES.md)。应用不附带商业歌曲。请仅处理有权使用的音频、封面和歌词。
 
+每个正式 Release 同时提供第三方对应源码包。组件版本、构建配置与修改库的方法见 [第三方源码说明](docs/THIRD_PARTY_SOURCE.md)。
+
 版本变更见 [更新记录](docs/CHANGELOG.md)。

@@ -12,6 +12,18 @@ Future<void> main() async {
     yield LicenseEntryWithLineBreaks([
       'FFmpegKit Audio',
     ], await rootBundle.loadString('licenses/FFmpegKit-LGPL-3.0.txt'));
+    yield LicenseEntryWithLineBreaks([
+      'GNU GPL v3 (LGPL v3 incorporates GPL v3)',
+    ], await rootBundle.loadString('licenses/GPL-3.0.txt'));
+  });
+  LicenseRegistry.addLicense(() async* {
+    final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
+    for (final path in manifest.listAssets().where(
+      (path) => path.startsWith('licenses/native-'),
+    )) {
+      final name = path.split('/').skip(1).join('/');
+      yield LicenseEntryWithLineBreaks([name], await rootBundle.loadString(path));
+    }
   });
   final controller = LibraryController();
   await controller.initialize();

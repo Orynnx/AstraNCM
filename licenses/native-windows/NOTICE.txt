@@ -1,0 +1,183 @@
+FFmpegKit 8.1.3 for Windows x86_64, "audio" variant
+
+FFmpeg n8.1.3 (unmodified, https://github.com/arthenica/FFmpeg/tree/n8.1.3),
+built as shared libraries and licensed LGPL-3.0-or-later. See FFmpeg/.
+libffmpegkit.dll is FFmpegKit, licensed LGPL-3.0. See ffmpeg-kit/LICENSE.
+Build scripts and wrapper source: https://github.com/sk3llo/ffmpeg-kit/tree/windows-8.1.3
+Toolchain: gcc.exe (Rev7, Built by MSYS2 project) 16.2.0, GNU ld (GNU Binutils) 2.47.20260726
+
+Bundled third-party DLLs. All are unmodified MSYS2 (mingw-w64-ucrt-x86_64) package
+binaries. Each package's license files are under third-party/<package>/,
+and its complete corresponding source is the MSYS2 source package listed.
+
+mingw-w64-ucrt-x86_64-bzip2 1.0.8-4
+  License: custom
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://sourceware.org/bzip2/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-bzip2-1.0.8-4.src.tar.zst
+  DLLs:
+    libbz2-1.dll  sha256:1790bf6473c9d48db14c1f0ee8124142327556d281299ea2a72ee361118ee01a
+
+mingw-w64-ucrt-x86_64-lame 4.0-1
+  License: LGPL
+  License files: upstream sources in the MSYS2 source package (package installs none)
+  Upstream: https://lame.sourceforge.io/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-lame-4.0-1.src.tar.zst
+  DLLs:
+    libmp3lame-0.dll  sha256:d28ee2c6d87346e3a4d96b03731362273c6ee24ee14d7b861be57c5b366aab79
+
+mingw-w64-ucrt-x86_64-libgcc 16.2.0-7
+  License: spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://gcc.gnu.org
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-gcc-16.2.0-7.src.tar.zst
+  DLLs:
+    libgcc_s_seh-1.dll  sha256:44f6318f96eb2aaf6e90400bb1178ab6d55b01ae2cf24846d6b30d96e87e89dd
+
+mingw-w64-ucrt-x86_64-libgomp 16.2.0-7
+  License: spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://gcc.gnu.org
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-gcc-16.2.0-7.src.tar.zst
+  DLLs:
+    libgomp-1.dll  sha256:3de964e7d130009a9c58f70f01698552e3debc0707f0e19d4d1a7d7bec90052e
+
+mingw-w64-ucrt-x86_64-libiconv 1.19.1-1
+  License: spdx:LGPL-2.1-or-later documentation:spdx:GPL-3.0-or-later
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://www.gnu.org/software/libiconv/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-libiconv-1.19.1-1.src.tar.zst
+  DLLs:
+    libiconv-2.dll  sha256:9824e9f78e76ad513e5ba0d697c60de2fb24a21c20922bc2f918c86998a08cab
+
+mingw-w64-ucrt-x86_64-libilbc 3.0.4-3
+  License: BSD
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://github.com/TimothyGu/libilbc/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-libilbc-3.0.4-3.src.tar.zst
+  DLLs:
+    libilbc.dll  sha256:f8888e650a2662da4c51d2674a8524917ae2f30a58bb6d31fae4be0663d15f53
+
+mingw-w64-ucrt-x86_64-libogg 1.3.6-1
+  License: spdx:BSD-3-Clause
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://xiph.org/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-libogg-1.3.6-1.src.tar.zst
+  DLLs:
+    libogg-0.dll  sha256:2f102fba6f2a49516be85cb2643f6a9ba394dc5657aedb3ea235b6603c12d3d2
+
+mingw-w64-ucrt-x86_64-libsoxr 0.1.3-6
+  License: spdx:LGPL-2.1-or-later
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://sourceforge.net/p/soxr/wiki/Home/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-libsoxr-0.1.3-6.src.tar.zst
+  DLLs:
+    libsoxr.dll  sha256:47f6a0fbaa08f7ba38b051de741ebc7a2613bfb3ed276ebbe6fbafb6ee47b445
+
+mingw-w64-ucrt-x86_64-libstdc++ 16.2.0-7
+  License: spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://gcc.gnu.org
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-gcc-16.2.0-7.src.tar.zst
+  DLLs:
+    libstdc++-6.dll  sha256:098e4964e3c8179847f7a1c313d2e8020ca12df3f1d18878a417a8f54d41505a
+
+mingw-w64-ucrt-x86_64-libva 2.24.1-1
+  License: spdx:MIT
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://intel.github.io/libva/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-libva-2.24.1-1.src.tar.zst
+  DLLs:
+    libva.dll  sha256:20591e45edfcbf7f4b5735f9096b19be9796b0f61d1ab041f39d2732357593ae
+    libva_win32.dll  sha256:2721e9c28099699b6d723d3d56671ca46db21a5bdb9e2c41df516da17d6539b7
+
+mingw-w64-ucrt-x86_64-libvorbis 1.3.7-3
+  License: custom
+  License files: upstream sources in the MSYS2 source package (package installs none)
+  Upstream: https://xiph.org/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-libvorbis-1.3.7-3.src.tar.zst
+  DLLs:
+    libvorbis-0.dll  sha256:d1b40d7f33171ccb8cd2a238bea36c01176c54de5bf22afae332fb33f26a008f
+    libvorbisenc-2.dll  sha256:971cfa7c8866653aae9760a317dc3838e821f3911d9c6a8a8ef90f4a13de798f
+
+mingw-w64-ucrt-x86_64-libwinpthread 14.0.0.r598.ge3d18511f-1
+  License: spdx:MIT AND BSD-3-Clause
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://www.mingw-w64.org/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-winpthreads-14.0.0.r598.ge3d18511f-1.src.tar.zst
+  DLLs:
+    libwinpthread-1.dll  sha256:94a9a4e2fe27b4bc827a4b209e9deb4cc3dc34bc025df06b849144f9d4c588f8
+
+mingw-w64-ucrt-x86_64-mpg123 1.33.7-1
+  License: spdx:LGPL-2.1-or-later
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://www.mpg123.com/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-mpg123-1.33.7-1.src.tar.zst
+  DLLs:
+    libmpg123-0.dll  sha256:bd63359e95781ce1a9f4e1d0d7c98be32583731e34d09df0c6a020d215048ff5
+
+mingw-w64-ucrt-x86_64-opencore-amr 0.1.6-1
+  License: Apache
+  License files: upstream sources in the MSYS2 source package (package installs none)
+  Upstream: https://opencore-amr.sourceforge.io/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-opencore-amr-0.1.6-1.src.tar.zst
+  DLLs:
+    libopencore-amrnb-0.dll  sha256:9d36d5661fd002f8889d90e0a53f2c5d693c641c075ef55c26ade85d958d1369
+    libopencore-amrwb-0.dll  sha256:54341e49eab692d77e0ff8534a40a3cce6d0d58b9cd157ed69c817c4b852bbdb
+
+mingw-w64-ucrt-x86_64-opus 1.6.1-2
+  License: spdx:BSD-3-Clause
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://www.opus-codec.org/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-opus-1.6.1-2.src.tar.zst
+  DLLs:
+    libopus-0.dll  sha256:e747edad6bf02cf5cdcce417b95be3b7ba108f93df1b024778be5d73fa6dae39
+
+mingw-w64-ucrt-x86_64-shine 3.1.1-2
+  License: GPL2
+  License files: upstream sources in the MSYS2 source package (package installs none)
+  Upstream: https://github.com/savonet/shine
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-shine-3.1.1-2.src.tar.zst
+  DLLs:
+    libshine-3.dll  sha256:fe5760583da05f4abb3394a01ebb30aa425a60715c65cfc5fa68968df5dc73a8
+
+mingw-w64-ucrt-x86_64-speex 1.2.1-1
+  License: BSD
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://speex.org/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-speex-1.2.1-1.src.tar.zst
+  DLLs:
+    libspeex-1.dll  sha256:70517dd82e962c0956f0e8d3bb700cd7ecc62b8c08741b35d71f2e95d601621d
+
+mingw-w64-ucrt-x86_64-twolame 0.4.0-3
+  License: LGPL
+  License files: upstream sources in the MSYS2 source package (package installs none)
+  Upstream: https://www.twolame.org/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-twolame-0.4.0-3.src.tar.zst
+  DLLs:
+    libtwolame-0.dll  sha256:cdf1f7ab897135ffee0bae5e2e732e8540afcd343aeb91750450f55cc82afce4
+
+mingw-w64-ucrt-x86_64-vo-amrwbenc 0.1.3-2
+  License: spdx:Apache-2.0
+  License files: upstream sources in the MSYS2 source package (package installs none)
+  Upstream: https://sourceforge.net/projects/opencore-amr/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-vo-amrwbenc-0.1.3-2.src.tar.zst
+  DLLs:
+    libvo-amrwbenc-0.dll  sha256:a3d5f2c0412893485e9e766a4b444e46bd96d7cbf97b8be6a55a6b98216b817d
+
+mingw-w64-ucrt-x86_64-xz 5.8.4-1
+  License: spdx:0BSD AND LGPL-2.1-or-later AND GPL-2.0-or-later
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://tukaani.org/xz
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-xz-5.8.4-1.src.tar.zst
+  DLLs:
+    liblzma-5.dll  sha256:d97a260b8bb4f6affc34ec47249429240068b94bb6f7dc30c4d64daaafb3ac69
+
+mingw-w64-ucrt-x86_64-zlib 1.4-2
+  License: spdx:Zlib
+  License files: installed package (/ucrt64/share/licenses)
+  Upstream: https://www.zlib.net/
+  Source: https://repo.msys2.org/mingw/sources/mingw-w64-zlib-1.4-2.src.tar.zst
+  DLLs:
+    libz-1.dll  sha256:934103c50623302548a1cf66fbc22f0029e4eb4556343252a505e2fc005e835f
+

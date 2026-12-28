@@ -4,7 +4,7 @@ import 'package:crypto/crypto.dart';
 import 'package:http/http.dart' as http;
 import 'package:path/path.dart' as p;
 
-const appVersion = '1.2.1';
+const appVersion = '1.2.2';
 const releaseNotes =
     '精简全界面文案；修复空选择编辑器；修复标签模式下单首 NCM 转换';
 int compareVersions(String a, String b) {

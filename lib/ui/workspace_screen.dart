@@ -2271,7 +2271,7 @@ class _WorkspaceScreenState extends State<WorkspaceScreen> {
                           applicationIcon: brandMark(48),
                           children: const [
                             Text(
-                              '由 Codex 与 Claude Opus 5.5 Max 协作开发。\n\n音频处理使用 FFmpegKit Audio（LGPL-3.0）。元数据来自 Apple Music，歌词来自 LRCLIB。',
+                              '由 Codex 与 Claude Opus 5.5 Max 协作开发。\n\n音频处理使用 FFmpeg 与 FFmpegKit。各组件许可证和源码地址见「查看许可」及项目第三方声明。元数据来自 Apple Music，歌词来自 LRCLIB。',
                             ),
                           ],
                         ),

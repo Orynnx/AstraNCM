@@ -1,7 +1,7 @@
 name: astra_ncm
 description: AstraNCM Dump — 音乐转换与标签工坊
 publish_to: none
-version: 1.2.1+4
+version: 1.2.2+5
 environment:
   sdk: ^3.12.2
 dependencies:
@@ -9,7 +9,7 @@ dependencies:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-  ffmpeg_kit_flutter_new_audio: 2.5.2
+  ffmpeg_kit_flutter_new_audio: 3.0.0
   file_picker: ^10.3.10
   desktop_drop: ^0.7.0
   path: ^1.9.1
@@ -30,3 +30,45 @@ flutter:
   assets:
     - assets/demo/
     - licenses/
+    - licenses/native-android/
+    - licenses/native-android/FFmpeg/
+    - licenses/native-android/ffmpeg-kit/
+    - licenses/native-android/third-party/cpu-features/
+    - licenses/native-android/third-party/lame/
+    - licenses/native-android/third-party/libc++/
+    - licenses/native-android/third-party/libiconv/
+    - licenses/native-android/third-party/libilbc/
+    - licenses/native-android/third-party/libogg/
+    - licenses/native-android/third-party/libvorbis/
+    - licenses/native-android/third-party/opencore-amr/
+    - licenses/native-android/third-party/opus/
+    - licenses/native-android/third-party/shine/
+    - licenses/native-android/third-party/soxr/
+    - licenses/native-android/third-party/speex/
+    - licenses/native-android/third-party/twolame/
+    - licenses/native-android/third-party/vo-amrwbenc/
+    - licenses/native-windows/
+    - licenses/native-windows/FFmpeg/
+    - licenses/native-windows/ffmpeg-kit/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-bzip2/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-lame/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-libgcc/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-libgomp/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-libiconv/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-libiconv/libcharset/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-libilbc/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-libogg/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-libsoxr/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-libstdc++/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-libva/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-libvorbis/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-libwinpthread/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-mpg123/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-opencore-amr/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-opus/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-shine/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-speex/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-twolame/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-vo-amrwbenc/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-xz/
+    - licenses/native-windows/third-party/mingw-w64-ucrt-x86_64-zlib/

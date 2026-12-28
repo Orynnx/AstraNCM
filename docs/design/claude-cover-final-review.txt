@@ -1,0 +1,687 @@
+- complementary "Sidebar":
+  - button "Show sidebar":
+    - generic: 
+  - link "Claude":
+    - /url: /new
+    - generic: Claude
+  - radiogroup "Mode":
+    - radio "Chat and Cowork" [checked]:
+      - generic: 
+    - radio [checked]
+    - radio "Code":
+      - generic: 
+    - radio
+  - link "New":
+    - /url: /new
+    - generic: 
+    - generic: New
+    - generic: Ctrl
+    - generic: +
+    - generic: Shift
+    - generic: +
+    - generic: O
+  - button "Quick task":
+    - generic: 
+  - link "Projects":
+    - /url: /cowork/projects
+    - generic: 
+    - generic: Projects
+  - button "Create project":
+    - generic: 
+  - link "Artifacts":
+    - /url: /artifacts
+    - generic: 
+    - generic: Artifacts
+  - button "New from a template":
+    - generic: 
+  - link "Scheduled":
+    - /url: /scheduled-task
+    - generic: 
+    - generic: Scheduled
+  - link "Customize":
+    - /url: /customize
+    - generic: 
+    - generic: Customize
+  - button "More navigation items":
+    - generic: 
+    - generic: More
+  - button "Pinned" [expanded]:
+    - generic: Pinned
+    - generic: 
+  - link "考研数学":
+    - /url: /project/01a0eb81-569b-73a0-a159-6716ca23026a
+    - button "Toggle chats for 考研数学":
+      - generic: 
+    - generic: 考研数学
+  - button "More options for 考研数学":
+    - generic: 
+  - button "Chats and tasks" [expanded]:
+    - generic: Chats and tasks
+    - generic: 
+  - button "View all":
+    - generic: 
+  - button "Filter and group recents":
+    - generic: 
+  - 'link "Idle AstraNCM Dump: Flutter 跨平台音乐解密应用设计"':
+    - /url: /chat/58802277-3c62-4dee-ae84-6e101f715a3d
+    - img "Idle"
+    - generic: "AstraNCM Dump: Flutter 跨平台音乐解密应用设计"
+  - 'button "More options for AstraNCM Dump: Flutter 跨平台音乐解密应用设计"':
+    - generic: 
+  - link "Idle 我会不会让别人讨厌":
+    - /url: /chat/6b4a7b8f-865a-4d90-81b7-a9ce60e7753b
+    - img "Idle"
+    - generic: 我会不会让别人讨厌
+  - button "More options for 我会不会让别人讨厌":
+    - generic: 
+  - link "Mark as unread 江南大学校园卡设计":
+    - /url: /cowork/cse_0171pVghC9Ukj2KCjurViqwh
+    - button "Mark as unread":
+      - img "Done"
+    - generic: 江南大学校园卡设计
+  - button "More options for 江南大学校园卡设计":
+    - generic: 
+  - link "Idle Sam Altman和Dario Amodei的视频":
+    - /url: /chat/c90bcc9e-d30c-45b6-a57c-b7df99b7766d
+    - img "Idle"
+    - generic: Sam Altman和Dario Amodei的视频
+  - button "More options for Sam Altman和Dario Amodei的视频":
+    - generic: 
+  - link "Idle 维也纳艺术学院落榜后的出路":
+    - /url: /chat/68963f23-8329-4c94-b9b6-9734beae3446
+    - img "Idle"
+    - generic: 维也纳艺术学院落榜后的出路
+  - button "More options for 维也纳艺术学院落榜后的出路":
+    - generic: 
+  - link "Idle Ciallo greeting exchange":
+    - /url: /chat/aaa1e834-95c4-4fe0-8abc-760310e1497d
+    - img "Idle"
+    - generic: Ciallo greeting exchange
+  - button "More options for Ciallo greeting exchange":
+    - generic: 
+  - link "Idle 同性爱情的辩论赛":
+    - /url: /chat/d67b2078-ce1a-417a-8ac7-a072c3bf9572
+    - img "Idle"
+    - generic: 同性爱情的辩论赛
+  - button "More options for 同性爱情的辩论赛":
+    - generic: 
+  - link "Idle 同性爱情的辩论赛":
+    - /url: /chat/024ba49f-a4d9-4eed-b4e0-8cdd18abf881
+    - img "Idle"
+    - generic: 同性爱情的辩论赛
+  - button "More options for 同性爱情的辩论赛":
+    - generic: 
+  - link "Idle Structured debate on same-sex love and blessings":
+    - /url: /chat/69585df7-d511-4682-91f7-f61e56d1840e
+    - img "Idle"
+    - generic: Structured debate on same-sex love and blessings
+  - button "More options for Structured debate on same-sex love and blessings":
+    - generic: 
+  - link "Idle 劝阻他人生气的真实意图":
+    - /url: /chat/997c5242-e3e0-4d91-8067-6d0bfddad522
+    - img "Idle"
+    - generic: 劝阻他人生气的真实意图
+  - button "More options for 劝阻他人生气的真实意图":
+    - generic: 
+  - link "Idle Claude在中国的使用限制":
+    - /url: /chat/24761dae-93ea-436e-8fa5-b769bf81e65d
+    - img "Idle"
+    - generic: Claude在中国的使用限制
+  - button "More options for Claude在中国的使用限制":
+    - generic: 
+  - link "Idle Claude Desktop下载位置":
+    - /url: /chat/938db7e4-f25d-4683-9c9d-19788a1013a9
+    - img "Idle"
+    - generic: Claude Desktop下载位置
+  - button "More options for Claude Desktop下载位置":
+    - generic: 
+  - link "Idle 充值20美元":
+    - /url: /chat/2f2d224a-b381-422e-b819-c9214568b68f
+    - img "Idle"
+    - generic: 充值20美元
+  - button "More options for 充值20美元":
+    - generic: 
+  - link "Idle Mac mini 性价比评估":
+    - /url: /chat/f5ebdb42-0233-4d16-b42e-36e459ba026e
+    - img "Idle"
+    - generic: Mac mini 性价比评估
+  - button "More options for Mac mini 性价比评估":
+    - generic: 
+  - link "Idle 解答题目":
+    - /url: /chat/50d418ea-81a5-42d1-bfa7-31adc4d8a9e9
+    - img "Idle"
+    - generic: 解答题目
+  - button "More options for 解答题目":
+    - generic: 
+  - link "Idle Untitled":
+    - /url: /chat/6f7d175e-48ec-4570-8b0e-7d8e05455613
+    - img "Idle"
+    - generic: Untitled
+  - button "More options":
+    - generic: 
+  - link "Idle PPT设计风格对比与比赛答辩最佳实践":
+    - /url: /chat/943a5215-570e-4021-99e0-5f9914102f59
+    - img "Idle"
+    - generic: PPT设计风格对比与比赛答辩最佳实践
+  - button "More options for PPT设计风格对比与比赛答辩最佳实践":
+    - generic: 
+  - link "Idle 福瑞控与性取向的关联":
+    - /url: /chat/4449c03a-2722-4b14-9fc8-9565ee89a0a3
+    - img "Idle"
+    - generic: 福瑞控与性取向的关联
+  - button "More options for 福瑞控与性取向的关联":
+    - generic: 
+  - link "Idle 聊天记录分析请求":
+    - /url: /chat/58ea0d68-e805-44a7-bc6d-2c910aaf60ac
+    - img "Idle"
+    - generic: 聊天记录分析请求
+  - button "More options for 聊天记录分析请求":
+    - generic: 
+  - link "Idle Tensor core与显卡AI能力的关系":
+    - /url: /chat/a171df75-dbf6-48b0-9fd6-a4e6c31c1404
+    - img "Idle"
+    - generic: Tensor core与显卡AI能力的关系
+  - button "More options for Tensor core与显卡AI能力的关系":
+    - generic: 
+  - button "View all"
+  - button "Kyto Pro":
+    - generic: Kyto
+    - generic: ·
+    - generic: Pro
+    - generic: 
+  - link "Get apps and extensions":
+    - /url: /downloads
+    - generic: 
+- separator "Resize sidebar"
+- main:
+  - 'button "AstraNCM Dump: Flutter 跨平台音乐解密应用设计, rename chat"':
+    - generic: "AstraNCM Dump: Flutter 跨平台音乐解密应用设计"
+  - 'button "More options for AstraNCM Dump: Flutter 跨平台音乐解密应用设计"':
+    - generic: 
+  - button "Files":
+    - generic: 
+  - button "Share":
+    - generic: Share
+  - status: Claude finished the response
+  - feed "Chat messages":
+    - paragraph: Use the up and down arrow keys to move between messages.
+    - button "Load earlier messages"
+    - article "Message 10 of 16":
+      - 'heading "Claude responded: 收到，原始音质那条按你的改，我原来的说法确实不准。对照盘点和 6 张截图，定稿需要修正的只有下面 8 处，其余照定稿做。" [level=2]'
+      - generic "核查关于页署名表述与模型名称准确性。":
+        - generic: 核查关于页署名表述与模型名称准确性。
+        - button "核查关于页署名表述与模型名称准确性。":
+          - generic: 
+      - status: 核查关于页署名表述与模型名称准确性。
+      - paragraph: 收到，原始音质那条按你的改，我原来的说法确实不准。对照盘点和 6 张截图，定稿需要修正的只有下面 8 处，其余照定稿做。
+      - list:
+        - strong: "\"导出格式\"改叫\"导出方式\"。"
+        - text: "\"原始音质\"本身不算一种格式，这正是你们列的风险 14。选项改为：原始音质、转成 MP3、转成 FLAC、转成 M4A、转成 WAV。MP3 和 M4A 的说明里显示当前码率，旁边放\"更改\"，直接弹出码率选择。"
+        - strong: 读不了的文件不进列表。
+        - text: 定稿写的"占一行、状态为失败"会和"重试失败项"的计数打架，撤回，沿用你们现在的做法。
+        - list:
+          - listitem: 不入列，底部提示"已添加 12 首，2 个文件无法读取"，带"查看"，点开是文件名加原因。
+          - listitem: 补一个导入中的状态：列表头写"正在读取 3 / 12"，主按钮置灰。Android 要拷贝副本，这个状态会比较久。
+          - listitem: 重复文件的提示只在能判重的 Windows 上出现。
+        - strong: 补上搜索，并写死作用范围。
+        - text: 定稿漏了转换页的搜索。
+        - list:
+          - listitem: 列表满 8 首时，"选择"左边出现搜索图标（手机在应用栏），匹配歌名、歌手、文件名。
+          - listitem: 搜索和状态筛选只影响显示，主按钮始终转换全部待转换的歌。
+          - listitem: 多选里的"全选"只勾当前可见的行。
+          - listitem: 筛选或搜索生效时，列表头写"显示 3 首，共 12 首"。
+        - strong: 进行中统一用"停止"，全部只读。
+        - text: 我在按钮上写"取消"、确认框里写"停止"，自己违反了"一个词"原则。
+        - list:
+          - listitem: 按钮"停止"，确认后变成禁用的"正在停止…"。
+          - listitem: 被停掉的那一首直接显示为待转换，不单列"已取消"。
+          - listitem: 进行中所有歌曲的编辑器都只读，以你们的现状为准；状态卡改为"正在转换，结束后可以继续修改。"
+          - listitem: Android 的行动栏第二行写"转换期间请保持应用打开"。
+        - strong: 保存位置始终可见，并增加"未选择"状态。
+        - text: 矮屏也不隐藏保存位置。Android 7–9 没有默认目录：位置处用琥珀色写"请选择保存位置"，点主按钮先弹目录选择，选完自动开始。
+        - strong: 封面三处。
+        - list:
+          - listitem: 没有封面一律用灰色占位（浅灰底加音符）。彩色唱片图只在用户点了生成之后作为真封面出现；现在列表行和已导出页都拿它当占位，会让人以为已有封面。
+          - listitem: 菜单里的"生成封面"改叫"生成唱片图案"，免得被当成 AI 找图。
+          - listitem: 已导出页要显示真封面：导出时存一张小缩略图；本轮做不到就统一用灰色占位。
+        - strong: 联网补全五处。
+        - list:
+          - listitem: 来源统一写"Apple Music"，对话框和设置的隐私说明里都不用"iTunes"。
+          - listitem: 候选里没有的字段不进确认列表，也绝不清空现有值；现在的整体替换会丢字段。
+          - listitem: 封面下载失败时照常应用其余勾选项，提示"封面没有下载成功，其余 4 项已应用"，带"重试"。底层异常只进"复制错误信息"。
+          - listitem: 对话框尺寸取 min(760, 窗口宽 − 48) × min(648, 窗口高 − 48)，两栏各自滚动，按钮栏固定。窗口宽小于 720 或高小于 560 时改用手机的两页流程。
+          - listitem: 搜索框保留你们现在的单输入框即可。
+        - strong: 按现有能力对齐。
+        - list:
+          - listitem: 歌词段补回"导入文件"（LRC / TXT），放在"查找歌词"左边。
+          - listitem: 批量编辑只列现有五项：歌手、专辑、专辑歌手、年份、流派。"统一封面"和碟号本轮不做就不显示。
+          - listitem: 已导出的行，菜单用你们现有的"打开"和"再次转换"，Windows 多一项"在文件夹中显示"。
+          - listitem: "\"撤销\"期间先别删 Android 的导入副本，提示消失后再删。\"恢复导入时的信息\"如果没有原始快照，这一项直接去掉。"
+          - listitem: 设置：去掉"默认导出格式"，方式在行动栏里选并记住上次的。"文件命名"改回开关"文件名带上歌手"，说明"歌手 - 歌名；重名自动加序号"。码率一行改为"MP3 与 M4A 码率"，说明"M4A 最高 256 kbps"。"使用小贴士"删掉，Windows 在关于里留一行"键盘快捷键"。
+          - listitem: 关于页署名建议写 Claude Opus 5.5；据我所知 Max 是订阅档位，不在模型名里。
+      - paragraph: 哼哼，就这些，等你的新截图来二审～
+      - toolbar "Message actions":
+        - button "Copy":
+          - generic: 
+        - status
+        - button "Read aloud":
+          - generic: 
+        - button "Good response":
+          - generic: 
+        - button "Bad response":
+          - generic: 
+        - button "Retry":
+          - generic: 
+        - time: 17 hours ago
+    - button "Load later messages"
+    - article "Message 12 of 16":
+      - 'heading "Claude responded: 哼哼，封面这块交给我！入口名我改一下主意：上一轮说的\"生成唱片图案\"作废，统一叫 制作封面，唱片降为四种风格之一。" [level=2]'
+      - generic "完善第四种唱片风格并规划响应式布局细节。":
+        - generic: 完善第四种唱片风格并规划响应式布局细节。
+        - button "完善第四种唱片风格并规划响应式布局细节。":
+          - generic: 
+      - status: 完善第四种唱片风格并规划响应式布局细节。
+      - paragraph:
+        - text: 哼哼，封面这块交给我！入口名我改一下主意：上一轮说的"生成唱片图案"作废，统一叫
+        - strong: 制作封面
+        - text: ，唱片降为四种风格之一。
+      - list:
+        - strong: 入口与命名
+        - list:
+          - listitem: 单首："更换封面"菜单三项：选择图片、制作封面、移除封面。
+          - listitem: 批量：封面一栏放两个按钮"选择图片""制作封面"。
+          - listitem: 窗口标题"制作封面"，标题下常驻一行："在本机绘制，不联网，也不用 AI。"全程不出现"生成""智能"这类词。
+        - strong: 四种风格
+        - text: （画布 1024，四周留白 80）
+        - table:
+          - rowgroup:
+            - row "风格 画什么 \"换一版\"改变什么 文字位置":
+              - columnheader "风格"
+              - columnheader "画什么"
+              - columnheader "\"换一版\"改变什么"
+              - columnheader "文字位置"
+          - rowgroup:
+            - row "海报 纯底色加大字标题，一条 8 × 160 的强调色短线 四种版式轮换：标题顶左、标题底左、底部三分之一色块压信息、竖排（仅标题全是汉字且不超过 8 字时可抽到） 标题就是主体；副标题 44，小字 32":
+              - cell "海报"
+              - cell "纯底色加大字标题，一条 8 × 160 的强调色短线"
+              - cell "四种版式轮换：标题顶左、标题底左、底部三分之一色块压信息、竖排（仅标题全是汉字且不超过 8 字时可抽到）"
+              - cell "标题就是主体；副标题 44，小字 32"
+            - row "几何 4 × 4 网格（每格 256），5–7 格放整圆、半圆、四分之一圆、方块、三角 图形种类、朝向、落在哪几格、用哪种颜色 左下两格留空放字：标题 56，副标题 36":
+              - cell "几何"
+              - cell "4 × 4 网格（每格 256），5–7 格放整圆、半圆、四分之一圆、方块、三角"
+              - cell "图形种类、朝向、落在哪几格、用哪种颜色"
+              - cell "左下两格留空放字：标题 56，副标题 36"
+            - row "律动 40 根圆头竖条，条宽 12、间距 10，沿 y = 440 上下对称，高度 80–640，由两条正弦叠加，颜色从强调色 1 渐变到强调色 2 两条正弦的频率和相位 底部左对齐：标题 64，副标题 40":
+              - cell "律动"
+              - cell "40 根圆头竖条，条宽 12、间距 10，沿 y = 440 上下对称，高度 80–640，由两条正弦叠加，颜色从强调色 1 渐变到强调色 2"
+              - cell "两条正弦的频率和相位"
+              - cell "底部左对齐：标题 64，副标题 40"
+            - row "唱片 现有的唱片画法：直径 760 的盘面、同心纹路、圆标 盘面位置三选一：居中、右侧出血一半、右下只露四分之一 标题不超过 10 字放圆标内，超过则移到左上角":
+              - cell "唱片"
+              - cell "现有的唱片画法：直径 760 的盘面、同心纹路、圆标"
+              - cell "盘面位置三选一：居中、右侧出血一半、右下只露四分之一"
+              - cell "标题不超过 10 字放圆标内，超过则移到左上角"
+        - text: 律动风格下方加一行小字："条纹由歌名和歌手算出，不代表真实波形。"
+        - strong: 配色与"换一版"
+        - list:
+          - text: 六套配色，每套四个颜色。色板画成 36 的圆，对角分成底色和强调色 1，选中时加 2 px 绿环。
+          - table:
+            - rowgroup:
+              - row "名称 底色 文字 强调色 1 强调色 2":
+                - columnheader "名称"
+                - columnheader "底色"
+                - columnheader "文字"
+                - columnheader "强调色 1"
+                - columnheader "强调色 2"
+            - rowgroup:
+              - 'row "墨绿 #0F3D36 #F3F2EE #7CCFBE #E3A47E"':
+                - cell "墨绿"
+                - cell "#0F3D36":
+                  - code: "#0F3D36"
+                - cell "#F3F2EE":
+                  - code: "#F3F2EE"
+                - cell "#7CCFBE":
+                  - code: "#7CCFBE"
+                - cell "#E3A47E":
+                  - code: "#E3A47E"
+              - 'row "纸白 #F3F2EE #1C1D1B #006B5F #C9774E"':
+                - cell "纸白"
+                - cell "#F3F2EE":
+                  - code: "#F3F2EE"
+                - cell "#1C1D1B":
+                  - code: "#1C1D1B"
+                - cell "#006B5F":
+                  - code: "#006B5F"
+                - cell "#C9774E":
+                  - code: "#C9774E"
+              - 'row "陶土 #B5532E #FFF6EC #F2C9A0 #2B1A12"':
+                - cell "陶土"
+                - cell "#B5532E":
+                  - code: "#B5532E"
+                - cell "#FFF6EC":
+                  - code: "#FFF6EC"
+                - cell "#F2C9A0":
+                  - code: "#F2C9A0"
+                - cell "#2B1A12":
+                  - code: "#2B1A12"
+              - 'row "夜蓝 #14213D #F4F1DE #FCA311 #5C7AEA"':
+                - cell "夜蓝"
+                - cell "#14213D":
+                  - code: "#14213D"
+                - cell "#F4F1DE":
+                  - code: "#F4F1DE"
+                - cell "#FCA311":
+                  - code: "#FCA311"
+                - cell "#5C7AEA":
+                  - code: "#5C7AEA"
+              - 'row "雾紫 #C9C2E8 #231F3A #5B4B9A #F6F1FF"':
+                - cell "雾紫"
+                - cell "#C9C2E8":
+                  - code: "#C9C2E8"
+                - cell "#231F3A":
+                  - code: "#231F3A"
+                - cell "#5B4B9A":
+                  - code: "#5B4B9A"
+                - cell "#F6F1FF":
+                  - code: "#F6F1FF"
+              - 'row "柠黄 #F2D34F #1F1B0A #E4572E #1F1B0A"':
+                - cell "柠黄"
+                - cell "#F2D34F":
+                  - code: "#F2D34F"
+                - cell "#1F1B0A":
+                  - code: "#1F1B0A"
+                - cell "#E4572E":
+                  - code: "#E4572E"
+                - cell "#1F1B0A":
+                  - code: "#1F1B0A"
+          - listitem: 文字和底色我是按深浅成对挑的，没有逐个实测对比度。请加一个断言：低于 4.5:1 时文字自动换成黑或白。
+          - listitem: "\"换一版\"只换种子，风格、配色、文字都不动。左边配一个\"上一版\"，保留最近 10 个种子，免得好看的那版一点就没了。"
+          - listitem: 初始种子取歌名加歌手的哈希，同一首歌每次打开看到的是同一张。
+        - strong: 窗口布局
+        - list:
+          - text: 宽度 ≥ 720：对话框 min(880, 窗口宽 − 48) × min(600, 窗口高 − 48)。
+          - list:
+            - listitem: 左侧是 440 的方形预览（圆角 12），预览下方并排"上一版""换一版"。
+            - listitem: 右侧控制栏自上而下：风格、配色、封面上的文字。
+            - listitem: 底部按钮栏固定："取消"和主按钮。
+          - text: 宽度 < 720：整页。
+          - list:
+            - listitem: 预览在最上，宽为屏宽 − 32，最大 400。
+            - listitem: 往下依次是"上一版 / 换一版"、风格、配色（可横滑）、文字。
+            - listitem: 文字默认折叠成一行摘要，点开才是输入框；主按钮固定在底部。
+          - listitem: 风格选择用四个 72 的实时缩略图，用当前文字和配色各画一张小的，下面标名字；选中的加 2 px 绿框。
+          - listitem: 改风格、配色、种子立即重画；打字 150 ms 后重画。
+        - strong: 文字来源与批量
+        - list:
+          - listitem: 三个输入框：主标题、副标题、小字。单首时默认取歌名、歌手、专辑；歌名为空用文件名（去扩展名），其余为空就不画。
+          - listitem: 输入框下注明："只改封面上的字，不会改标签。"
+          - listitem: 另有一个开关"显示文字"，默认开；关掉后几何和律动是纯图形。海报必须有主标题，为空时主按钮置灰，提示"海报风格需要一个主标题"。
+          - listitem: 标题自动缩排：海报从 176 起每次减 8，直到在 864 宽内排成 3 行以内，最小 72，再放不下就截断加省略号。
+          - text: 批量时控制栏顶部多一个分段开关：
+          - list:
+            - strong: 共用一张
+            - text: ：主标题取专辑名，副标题取专辑歌手；所选歌曲这两项不一致的就留空。
+            - strong: 每首一张
+            - text: ：风格和配色相同，文字取各自的歌名和歌手，种子为基础种子加每首的标识。预览处可翻看，写"预览第 1 / 12 首"。
+            - listitem: 所选歌曲专辑相同且非空时默认"共用一张"，否则默认"每首一张"。
+        - strong: 应用、撤销与文案
+        - list:
+          - listitem: 主按钮：单首"用作封面"；批量"用于所选 12 首"。
+          - listitem: 应用后关闭窗口，底部提示"已换上新封面"或"已为 12 首换上封面"，都带"撤销"。和其他修改一样自动保存，转换时写入文件。
+          - listitem: 把这次的"配方"（风格、配色、种子、三段文字）存进工作区。下次打开"制作封面"时接着上次调；封面若是用户选的图片，则从默认值开始。
+          - listitem: 输出建议用 1024 的 JPEG，质量 92；这个数值我没实测体积，你那边看一眼大小再定。
+      - paragraph: 等你实现完，把四种风格各截一张，加上批量窗口，我一起二审～
+      - toolbar "Message actions":
+        - button "Copy":
+          - generic: 
+        - status
+        - button "Read aloud":
+          - generic: 
+        - button "Good response":
+          - generic: 
+        - button "Bad response":
+          - generic: 
+        - button "Retry":
+          - generic: 
+        - time: 25 minutes ago
+    - article "Message 13 of 16":
+      - 'heading "You said: 这是按你的定稿实现后的真实Flutter组件截图，不是设计稿。多选批量字段/封面、灰占位、原始音质说明、两页联网确认、搜索作用范围、停止只读和撤销都已实现。四种封面附实际绘制图片；六配色、上一版/换一版、共用/每首一张、配方恢复已经接上。输出1024 PNG以保留文字边缘，体积约50–240KB。当前唱片文字统一放底…" [level=2]'
+      - button "phone-empty.png":
+        - generic: phone-empty.png
+      - button "phone-ready.png":
+        - generic: phone-ready.png
+      - button "phone-editor.png":
+        - generic: phone-editor.png
+      - button "phone-failure.png":
+        - generic: phone-failure.png
+      - button "tablet-drawer.png":
+        - generic: tablet-drawer.png
+      - button "desktop-1280-ready.png":
+        - generic: desktop-1280-ready.png
+      - button "desktop-1280-multiselect.png":
+        - generic: desktop-1280-multiselect.png
+      - button "desktop-1440-settings.png":
+        - generic: desktop-1440-settings.png
+      - button "desktop-1440-dark.png":
+        - generic: desktop-1440-dark.png
+      - button "cover-海报.png":
+        - generic: cover-海报.png
+      - button "cover-几何.png":
+        - generic: cover-几何.png
+      - button "cover-律动.png":
+        - generic: cover-律动.png
+      - button "cover-唱片.png":
+        - generic: cover-唱片.png
+      - paragraph: 这是按你的定稿实现后的真实Flutter组件截图，不是设计稿。多选批量字段/封面、灰占位、原始音质说明、两页联网确认、搜索作用范围、停止只读和撤销都已实现。四种封面附实际绘制图片；六配色、上一版/换一版、共用/每首一张、配方恢复已经接上。输出1024 PNG以保留文字边缘，体积约50–240KB。当前唱片文字统一放底部，海报三版式尚未做竖排。请逐张看布局、文案、层级和图案，仅列最多5项你认为必须改的地方，给具体改法，不调用工具、不新建文档。稍后补批量封面窗口图。
+      - toolbar "Message actions":
+        - time: 14 minutes ago
+        - button "Retry":
+          - generic: 
+        - button "Edit":
+          - generic: 
+        - button "Copy":
+          - generic: 
+        - status
+      - status
+    - article "Message 14 of 16":
+      - 'heading "Claude responded: 整体还原度很高，主线、分段和深色都对上了。逐张看下来，必须改的是这 5 处（尺寸是我目测截图得出的）：" [level=2]'
+      - generic "Refining poster rules and vinyl label text spacing.":
+        - generic: Refining poster rules and vinyl label text spacing.
+        - button "Refining poster rules and vinyl label text spacing.":
+          - generic: 
+      - status: Refining poster rules and vinyl label text spacing.
+      - paragraph: 整体还原度很高，主线、分段和深色都对上了。逐张看下来，必须改的是这 5 处（尺寸是我目测截图得出的）：
+      - list:
+        - strong: 手机三处。
+        - list:
+          - listitem: 列表里第一行一直是浅绿高亮（待转换、失败两张都是），但手机上没有常驻编辑器，会被读成"只选中了这一首"。改为：宽度 ≥ 1100 才常驻高亮；小于 1100 只在抽屉或整页打开期间高亮，关闭即清除。
+          - listitem: 失败态行动栏里的"查看已导出"被底部导航切掉了一半。宽度小于 600 时去掉这个文字按钮，下面就是"已导出"入口；行动栏回到 76 高。
+          - listitem: 空态那句"也可以把文件直接拖进窗口"按平台判断，Android 不显示。
+        - strong: 多选头部和批量面板。
+        - list:
+          - listitem: 批量面板的输入框标签骑在输入框上边缘，一半在框外。改用单首编辑器的同一个输入框组件：标签在框内上方，框高 52。
+          - listitem: 多选头部现在叠了三行（已选 2 首、批量编辑/移出列表、3 首待转换）。压成一行：关闭、"已选 2 首"、全选、移出列表；多选期间隐藏"3 首待转换"。
+          - listitem: 宽度 ≥ 1100 时右侧已经是批量面板，"批量编辑"按钮不显示。
+        - strong: "\"标签不全\"降噪。"
+        - text: 现在每一行都亮琥珀色，因为没封面也算；但灰色占位已经说明没封面了。
+        - list:
+          - listitem: 条件改为只看歌名和歌手。
+          - listitem: 文字改成具体的"缺歌名""缺歌手"，所有宽度都显示文字，去掉 ⓘ 图标；它在手机上挨着"⋯"，像个可以点的按钮。
+          - listitem: 编辑器里没有封面时，按钮写"添加封面"，有封面才写"更换封面"；现在"未添加封面"下面是"更换封面"，对不上。
+        - strong: 设置页对齐。
+        - list:
+          - listitem: "\"外观\"卡片比上下两张窄一半。改成同宽 640，一行内左边\"主题\"、右边分段开关。"
+          - listitem: "\"关于\"里的隐私说明和快捷键是居中小字，和全页左对齐不一致。改成两行普通列表行：\"隐私\"加说明，\"键盘快捷键\"加左对齐的按键列表；Android 不显示快捷键这一行。"
+          - text: Windows 上的路径按系统习惯显示成
+          - code: C:\Music\AstraNCM
+          - text: ，行动栏同理。
+        - strong: 封面图案三处。
+        - text: 律动可以直接过。
+        - list:
+          - strong: 几何
+          - text: ：现在像随机瓷砖。四条规则：
+          - list:
+            - listitem: 图形贴满格子，去掉格子之间的缝。
+            - listitem: 方块最多 1 个，其余用四分之一圆、半圆、整圆、三角。
+            - listitem: 三种颜色都用上，至少 1 个图形用文字色。
+            - listitem: 图形只落在右上 3 × 3 区域里相邻的 5–6 格，左列和底行留给文字；四分之一圆的圆心朝向相邻图形，让形状咬合。
+          - strong: 海报
+          - text: ：短线悬在画面正中，上下都不挨。移到副标题上方 32 px，与文字左对齐。竖排版式可以不做。
+          - strong: 唱片
+          - text: ：橙色圆标是全图最亮的地方，却是空的。
+          - list:
+            - listitem: 在圆标内加两圈同心细线，位置在半径的 62% 和 86%，线宽 3，用底色加 35% 不透明度。
+            - listitem: 居中版式把盘面缩到直径 680 并上移，让盘底不低于 y = 740，文字从 y = 790 起。现在四个字刚好擦边，标题一长就会压到盘面上。
+      - paragraph: 批量封面窗口的图到了我再接着看，哼哼～
+      - toolbar "Message actions":
+        - button "Copy":
+          - generic: 
+        - status
+        - button "Read aloud":
+          - generic: 
+        - button "Good response":
+          - generic: 
+        - button "Bad response":
+          - generic: 
+        - button "Retry":
+          - generic: 
+        - time: 11 minutes ago
+    - article "Message 15 of 16":
+      - 'heading "You said: 已按五组意见修正：窄屏不常驻高亮、手机失败栏去次按钮、批量字段共用单首输入组件、多选压缩、标签仅提示缺歌名/歌手、设置同宽左对齐、Windows路径规范。几何改为右上相邻5–6格/无缝/最多一方块/三色；海报短线挪到副标题上方；唱片居中缩小上移且圆标加环。补上实际批量制作窗口的手机/桌面图，以及修正后的图案。请只检查…" [level=2]'
+      - button "cover-studio-390.png":
+        - generic: cover-studio-390.png
+      - button "cover-studio-880.png":
+        - generic: cover-studio-880.png
+      - button "cover-几何.png":
+        - generic: cover-几何.png
+      - button "cover-唱片.png":
+        - generic: cover-唱片.png
+      - button "cover-海报.png":
+        - generic: cover-海报.png
+      - paragraph: 已按五组意见修正：窄屏不常驻高亮、手机失败栏去次按钮、批量字段共用单首输入组件、多选压缩、标签仅提示缺歌名/歌手、设置同宽左对齐、Windows路径规范。几何改为右上相邻5–6格/无缝/最多一方块/三色；海报短线挪到副标题上方；唱片居中缩小上移且圆标加环。补上实际批量制作窗口的手机/桌面图，以及修正后的图案。请只检查这个创作窗口，最多3项必要改动；不调用工具不做文档。
+      - toolbar "Message actions":
+        - time: 4 minutes ago
+        - button "Retry":
+          - generic: 
+        - button "Edit":
+          - generic: 
+        - button "Copy":
+          - generic: 
+        - status
+      - status
+    - article "Message 16 of 16":
+      - 'heading "Claude responded: 三张图案这版都可以过。创作窗口必须改的是这 3 处：" [level=2]'
+      - generic "梳理手机端返回按钮与底部按钮布局一致性。":
+        - generic: 梳理手机端返回按钮与底部按钮布局一致性。
+        - button "梳理手机端返回按钮与底部按钮布局一致性。":
+          - generic: 
+      - status: 梳理手机端返回按钮与底部按钮布局一致性。
+      - paragraph: 三张图案这版都可以过。创作窗口必须改的是这 3 处：
+      - list:
+        - strong: 手机上预览要一直看得见。
+        - text: 现在预览占满一屏宽，配色和文字都在折叠线以下；往下滑去调它们时预览已经滚走，看不到效果。
+        - list:
+          - listitem: 预览边长改为"屏宽 − 144"，上限 280；390 宽的屏上是 246。
+          - listitem: "\"换一版\"\"上一版\"竖着叠在预览右侧：按钮列宽 96，与预览间距 16。"
+          - listitem: 这一整块固定在标题栏下面不随滚动，只有风格、配色、文字在下方滚动。按 844 高的屏估算，四组控件能一屏放下。
+          - listitem: "\"每首一张\"的翻页条\"预览第 1 / 3 首\"也放进这块固定区。"
+          - listitem: 标题栏左侧加返回箭头，底部去掉"取消"，主按钮通栏。这样和歌曲信息页、联网补全确认页一致。
+        - strong: 文字区两处。
+        - list:
+          - listitem: "\"主标题\"的标签又骑在输入框上边缘，和上次批量面板是同一个问题；空着的\"副标题\"\"小字\"却把标签当占位符。三个框都换成单首编辑器的输入组件：标签始终在框内上方，空值显示灰字\"留空则不显示\"。"
+          - listitem: 海报风格下"显示文字"是灰色，滑块却停在开的位置，看不出是开是关，也看不出为什么点不动。海报风格时直接隐藏这一行，切到其他三种风格再出现。
+        - strong: 三处间距与一致性。
+        - list:
+          - listitem: "\"在本机绘制，不联网，也不用 AI。\"紧贴标题栏下沿，目测只有 4 px。上方留 16。"
+          - listitem: 风格缩略图目测只有 56，海报那张几乎就是一个深色方块。放大到 72，四种才分得开。
+          - listitem: 桌面底栏的"取消"在最左、主按钮在最右。改成和联网补全对话框一样：两个按钮都靠右，"取消"紧挨主按钮左边。
+      - paragraph: 哼哼，改完这三处，封面这块就可以收工啦～
+      - toolbar "Message actions":
+        - button "Copy":
+          - generic: 
+        - status
+        - button "Read aloud":
+          - generic: 
+        - button "Good response":
+          - generic: 
+        - button "Bad response":
+          - generic: 
+        - button "Retry":
+          - generic: 
+        - time: 3 minutes ago
+  - button "Scroll to bottom":
+    - generic: 
+  - generic: Run this in the background with Cowork
+  - generic: Cowork can work on complex tasks across Claude Docs without you watching. Send it off, come back to results.
+  - link "Try Cowork":
+    - /url: /new?surface=cowork
+    - generic: Try Cowork
+  - button "Dismiss":
+    - generic: 
+  - status
+  - status
+  - status
+  - generic: Write a message…
+  - textbox "Write your prompt to Claude":
+    - paragraph
+  - status
+  - button "Add files, connectors, and more":
+    - generic: 
+  - button "Dictate":
+    - generic: 
+  - group "Use voice mode":
+    - button "Use voice mode":
+    - button "Microphone":
+      - generic: 
+  - note:
+    - link "Claude is AI and can make mistakes. Please double-check responses.":
+      - /url: https://support.anthropic.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on
+      - text: Claude is AI and can make mistakes.
+      - generic: Please double-check responses.
+  - 'button "Model: Opus 5.5 Max 5.5× or more usage"':
+    - text: Opus 5.5
+    - generic: Max
+    - img "5.5× or more usage": 
+  - heading [level=3]: Content
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+  - button:
+    - paragraph: 已按审查实现：MP3 用 FFmpeg 产出 ID3v2.3 后自行替换标准 USLT；原始 FLAC 直接保留其余 metadata blocks 和未知注释、原样复制音频。源 FLAC 会用 STREAMINFO 的位深对 PCM 解码 MD5 做完整性验证，ffmpeg error 日志也视为失败。下面是新实现，请只指出会导致音频或标签错误的必要修复，短答，勿重做架构。正在两端集成测试。 import 'dart:convert'; import 'dart:io'; import 'dart:typed_data'; import '../models.dart'; Uint8Li
+    - paragraph: pasted
+  - button:
+    - heading [level=3]: current-experience.md
+    - paragraph: 123 lines
+    - paragraph: md
+  - status
+- status
+- region "Notifications"
+- status
+- iframe [id="intercom-frame"]

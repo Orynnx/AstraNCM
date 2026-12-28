@@ -1,0 +1,32 @@
+name: astra_ncm
+description: AstraNCM Dump — 音乐转换与标签工坊
+publish_to: none
+version: 1.2.1+4
+environment:
+  sdk: ^3.12.2
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  ffmpeg_kit_flutter_new_audio: 2.5.2
+  file_picker: ^10.3.10
+  desktop_drop: ^0.7.0
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  pointycastle: ^4.0.0
+  http: ^1.6.0
+  crypto: ^3.0.7
+  ffi: ^2.1.4
+  win32: 5.15.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/demo/
+    - licenses/

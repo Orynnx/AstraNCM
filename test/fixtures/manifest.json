@@ -1,0 +1,82 @@
+{
+  "flac-normal.ncm": {
+    "audioSha256": "7aecd68be4035a5fb67c51e086e973c652fe63ea90284e999a5a8fc245790e2c",
+    "format": "flac"
+  },
+  "flac-no-meta.ncm": {
+    "audioSha256": "7aecd68be4035a5fb67c51e086e973c652fe63ea90284e999a5a8fc245790e2c",
+    "format": "flac"
+  },
+  "flac-no-cover.ncm": {
+    "audioSha256": "7aecd68be4035a5fb67c51e086e973c652fe63ea90284e999a5a8fc245790e2c",
+    "format": "flac"
+  },
+  "flac-cover-pad.ncm": {
+    "audioSha256": "7aecd68be4035a5fb67c51e086e973c652fe63ea90284e999a5a8fc245790e2c",
+    "format": "flac"
+  },
+  "flac-dj.ncm": {
+    "audioSha256": "7aecd68be4035a5fb67c51e086e973c652fe63ea90284e999a5a8fc245790e2c",
+    "format": "flac"
+  },
+  "flac-lying-format.ncm": {
+    "audioSha256": "7aecd68be4035a5fb67c51e086e973c652fe63ea90284e999a5a8fc245790e2c",
+    "format": "flac"
+  },
+  "flac-bad-meta.ncm": {
+    "audioSha256": "7aecd68be4035a5fb67c51e086e973c652fe63ea90284e999a5a8fc245790e2c",
+    "format": "flac"
+  },
+  "flac-bad-magic.ncm": {
+    "audioSha256": "7aecd68be4035a5fb67c51e086e973c652fe63ea90284e999a5a8fc245790e2c",
+    "format": "flac"
+  },
+  "flac-bad-key.ncm": {
+    "audioSha256": "7aecd68be4035a5fb67c51e086e973c652fe63ea90284e999a5a8fc245790e2c",
+    "format": "flac"
+  },
+  "mp3-normal.ncm": {
+    "audioSha256": "7f4814203d464f1365ef2535a83818465c13f6e157b83049c8b3b565e1f48ebc",
+    "format": "mp3"
+  },
+  "mp3-no-meta.ncm": {
+    "audioSha256": "7f4814203d464f1365ef2535a83818465c13f6e157b83049c8b3b565e1f48ebc",
+    "format": "mp3"
+  },
+  "mp3-no-cover.ncm": {
+    "audioSha256": "7f4814203d464f1365ef2535a83818465c13f6e157b83049c8b3b565e1f48ebc",
+    "format": "mp3"
+  },
+  "mp3-cover-pad.ncm": {
+    "audioSha256": "7f4814203d464f1365ef2535a83818465c13f6e157b83049c8b3b565e1f48ebc",
+    "format": "mp3"
+  },
+  "mp3-dj.ncm": {
+    "audioSha256": "7f4814203d464f1365ef2535a83818465c13f6e157b83049c8b3b565e1f48ebc",
+    "format": "mp3"
+  },
+  "mp3-lying-format.ncm": {
+    "audioSha256": "7f4814203d464f1365ef2535a83818465c13f6e157b83049c8b3b565e1f48ebc",
+    "format": "mp3"
+  },
+  "mp3-bad-meta.ncm": {
+    "audioSha256": "7f4814203d464f1365ef2535a83818465c13f6e157b83049c8b3b565e1f48ebc",
+    "format": "mp3"
+  },
+  "mp3-bad-magic.ncm": {
+    "audioSha256": "7f4814203d464f1365ef2535a83818465c13f6e157b83049c8b3b565e1f48ebc",
+    "format": "mp3"
+  },
+  "mp3-bad-key.ncm": {
+    "audioSha256": "7f4814203d464f1365ef2535a83818465c13f6e157b83049c8b3b565e1f48ebc",
+    "format": "mp3"
+  },
+  "large.ncm": {
+    "audioSha256": "722595253c0e10f8f99e1cfb1522d17d124f8d4b8f47d9201afc51fdb78aecb0",
+    "format": "flac"
+  },
+  "id3-flac.ncm": {
+    "audioSha256": "020d4b968d3e08b2127397d7e05c23b0cbb5b586a77f469cc39e634b827aa7ea",
+    "format": "flac"
+  }
+}
